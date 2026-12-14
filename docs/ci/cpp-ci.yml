@@ -1,0 +1,56 @@
+name: C++17 Build & Smoke Tests
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile all C++17 implementations
+        run: |
+          set -e
+          for f in $(find data-structures graphs trees dynamic-programming strings-and-search -name "*.cpp" | sort); do
+            echo "Compiling $f ..."
+            g++ -std=c++17 -O2 -Wall -Wextra -Werror "$f" -o /tmp/algo_bin
+          done
+          echo "All C++17 files compiled cleanly!"
+
+      - name: Run smoke tests
+        run: |
+          set -e
+          # KMP smoke test
+          g++ -std=c++17 -O2 strings-and-search/kmp-pattern-matching/kmp.cpp -o /tmp/kmp
+          out=$(printf "ababcababa\nababa\n" | /tmp/kmp)
+          echo "KMP output: $out"
+          echo "$out" | grep -q "5"
+
+          # LCS smoke test
+          g++ -std=c++17 -O2 dynamic-programming/longest-common-subsequence/lcs.cpp -o /tmp/lcs
+          out=$(printf "AGGTAB\nGXTXAYB\n" | /tmp/lcs)
+          echo "LCS output: $out"
+          echo "$out" | grep -q "GTAB"
+
+          # 0/1 Knapsack smoke test
+          g++ -std=c++17 -O2 dynamic-programming/knapsack-01/knapsack_01.cpp -o /tmp/ks
+          out=$(printf "3 5\n2 3\n3 4\n4 5\n" | /tmp/ks)
+          echo "Knapsack output: $out"
+          [ "$out" = "7" ]
+
+          # Tree Diameter smoke test
+          g++ -std=c++17 -O2 trees/tree-diameter/tree_diameter.cpp -o /tmp/diam
+          out=$(printf "6\n1 2\n2 3\n2 4\n4 5\n5 6\n" | /tmp/diam)
+          echo "Tree Diameter output: $out"
+          [ "$out" = "4" ]
+
+          # Matrix Median smoke test
+          g++ -std=c++17 -O2 strings-and-search/matrix-median/matrix_median.cpp -o /tmp/mm
+          out=$(printf "3 3\n1 3 5\n2 6 9\n3 6 9\n" | /tmp/mm)
+          echo "Matrix Median output: $out"
+          [ "$out" = "5" ]
+
+          echo "All smoke tests passed!"
