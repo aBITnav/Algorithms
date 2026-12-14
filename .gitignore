@@ -1,23 +1,19 @@
-# Compiled binaries & object files
+# Compiled C++ binaries & objects
 *.out
 *.exe
 *.o
 *.obj
-*.so
-*.dylib
-*.dll
-*.a
-*.lib
-a.out
 *.dSYM/
-build/
+a.out
 
-# OS & editor files
+# Python (GIF generator)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & IDEs
 .DS_Store
 Thumbs.db
-*.swp
-*.swo
-*~
 .vscode/
 .idea/
-*.iml
