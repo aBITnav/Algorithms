@@ -1,0 +1,23 @@
+# Compiled binaries & object files
+*.out
+*.exe
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+a.out
+*.dSYM/
+build/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.iml
