@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+    branches: [master, main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install g++
+        run: sudo apt-get update && sudo apt-get install -y g++
+      - name: Compile all C++17 implementations
+        run: |
+          set -euo pipefail
+          tmp=$(mktemp -d)
+          count=0
+          while IFS= read -r -d '' f; do
+            echo "Compiling $f"
+            g++ -std=c++17 -O2 -Wall -Wextra "$f" -o "$tmp/bin_$count"
+            count=$((count + 1))
+          done < <(find . -name '*.cpp' -print0 | sort -z)
+          echo "Successfully compiled $count C++17 files."

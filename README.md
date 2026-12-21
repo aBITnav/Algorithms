@@ -1,6 +1,6 @@
 # Visual Algorithms Handbook (C++17)
 
-[![C++17 CI](https://github.com/aBITnav/Algorithms/actions/workflows/cpp-ci.yml/badge.svg)](https://github.com/aBITnav/Algorithms/actions/workflows/cpp-ci.yml)
+[![CI](https://github.com/aBITnav/Algorithms/actions/workflows/ci.yml/badge.svg)](https://github.com/aBITnav/Algorithms/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 Clean, modern **C++17** implementations of core competitive-programming and systems algorithms—each paired with a **custom dark-mode animated GIF walkthrough**, intuition, step-by-step trace, complexity trade-offs, common pitfalls, and runnable examples.
