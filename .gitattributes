@@ -1,2 +1,3 @@
-scripts/** linguist-vendored
-*.py linguist-generated=true
+scripts/** linguist-vendored=true
+scripts/generate_gifs.py linguist-vendored=true linguist-generated=true linguist-detectable=false
+*.py linguist-generated=true linguist-detectable=false
