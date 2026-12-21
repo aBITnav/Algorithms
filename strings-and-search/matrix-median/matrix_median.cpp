@@ -1,7 +1,7 @@
 // Copyright (c) 2018-2026 eAbhiSoft — Abhinav Jha (aBITnav)
 // Licensed under the eAbhiSoft Public License v1.0 (EASL-1.0)
 // SPDX-License-Identifier: LicenseRef-EASL-1.0
-// https://abitnav.github.io/eAbhiSoft/license.html
+// https://eabhisoft.github.io/eAbhiSoft/license.html
 
 // Median of a Row-Wise Sorted Matrix (Binary Search on Answer)
 // Time: O(R * log(C) * log(max - min)) | Space: O(1) auxiliary
