@@ -1,7 +1,7 @@
 # Visual Algorithms Handbook (C++17)
 
 [![C++17 CI](https://github.com/aBITnav/Algorithms/actions/workflows/cpp-ci.yml/badge.svg)](https://github.com/aBITnav/Algorithms/actions/workflows/cpp-ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![License: eAbhiSoft EASL-1.0](https://img.shields.io/badge/License-eAbhiSoft_EASL--1.0-6366f1?style=flat-square)](https://abitnav.github.io/eAbhiSoft/license.html)
 
 Clean, modern **C++17** implementations of core competitive-programming and systems algorithms—each paired with a **custom dark-mode animated GIF walkthrough**, intuition, step-by-step trace, complexity trade-offs, common pitfalls, and runnable examples.
 
@@ -75,3 +75,13 @@ Every animation is reproducibly generated from Python (`Pillow`):
 pip install pillow
 python3 scripts/generate_gifs.py
 ```
+
+---
+
+## License & Copyright
+
+[![License: eAbhiSoft EASL-1.0](https://img.shields.io/badge/License-eAbhiSoft_EASL--1.0-6366f1?style=flat-square)](https://abitnav.github.io/eAbhiSoft/license.html)
+
+**Copyright © 2018–2026 [eAbhiSoft](https://abitnav.github.io/eAbhiSoft/) — Founded by [Abhinav Jha (`aBITnav`)](https://github.com/aBITnav)**
+
+This project is an official artifact under the **eAbhiSoft** umbrella, licensed under the **[eAbhiSoft Public License v1.0 (`EASL-1.0`)](LICENSE)** (`LicenseRef-EASL-1.0`) — see [COPYRIGHT.md](COPYRIGHT.md), [NOTICE](NOTICE), and the [Interactive License Portal](https://abitnav.github.io/eAbhiSoft/license.html).

@@ -1,3 +1,8 @@
+// Copyright (c) 2018-2026 eAbhiSoft — Abhinav Jha (aBITnav)
+// Licensed under the eAbhiSoft Public License v1.0 (EASL-1.0)
+// SPDX-License-Identifier: LicenseRef-EASL-1.0
+// https://abitnav.github.io/eAbhiSoft/license.html
+
 // Worked Example: Codeforces 339D — Xenia and Bit Operations
 // Segment Tree where merge alternates between bitwise OR and bitwise XOR by depth.
 #include <iostream>
