@@ -1,3 +1,8 @@
+// Copyright (c) 2018-2026 eAbhiSoft — Abhinav Jha (aBITnav)
+// Licensed under the eAbhiSoft Public License v1.0 (EASL-1.0)
+// SPDX-License-Identifier: LicenseRef-EASL-1.0
+// https://abitnav.github.io/eAbhiSoft/license.html
+
 // Floyd-Warshall All-Pairs Shortest Path
 // Time: O(V^3) | Space: O(V^2)
 // Bug fix from original: replaced non-standard VLA with std::vector and added INF overflow guard.

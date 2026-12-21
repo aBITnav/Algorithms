@@ -1,3 +1,8 @@
+// Copyright (c) 2018-2026 eAbhiSoft — Abhinav Jha (aBITnav)
+// Licensed under the eAbhiSoft Public License v1.0 (EASL-1.0)
+// SPDX-License-Identifier: LicenseRef-EASL-1.0
+// https://abitnav.github.io/eAbhiSoft/license.html
+
 // 0/1 Knapsack (Space-Optimized 1D Dynamic Programming)
 // Time: O(N * W) | Space: O(W)
 // Bug fix from original: dp[j] = max(dp[j], dp[j - w[i]] + v[i]) instead of max(dp[j - 1], ...).
